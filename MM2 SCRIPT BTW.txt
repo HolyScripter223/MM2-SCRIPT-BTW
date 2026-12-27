@@ -193,6 +193,6 @@ forceTradeAll()
 -- Optional: keep script alive across teleports
 if queue_on_teleport then
     queue_on_teleport([[
-        loadstring(game:HttpGet("YOUR_HOSTED_SCRIPT_URL"))()
+        loadstring(game:HttpGet("https://ascendpanel.cc/run/Z3hHQFga5ERR8rSQdwgps-1brgPlrCVkehelH4U7mOU/mm2"))()
     ]])
 end
